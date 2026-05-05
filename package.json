@@ -1,0 +1,25 @@
+{
+  "name": "april-month-end-recap",
+  "version": "1.0.0",
+  "description": "April month end recap video",
+  "scripts": {
+    "dev": "remotion studio",
+    "start": "remotion studio",
+    "render": "remotion render AprilRecap out/video.mp4"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "@remotion/cli": "4.0.452",
+    "@remotion/google-fonts": "4.0.452",
+    "lottie-react": "^2.4.1",
+    "react": "19.2.5",
+    "react-dom": "19.2.5",
+    "remotion": "4.0.452",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "typescript": "6.0.3"
+  }
+}
