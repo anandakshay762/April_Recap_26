@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, interpolate, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Audio, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { Easing } from "remotion";
 import { CompositionProps } from "../schema";
 import { PersistentChrome } from "./components/PersistentChrome";
@@ -93,6 +93,7 @@ export const GoogleSearchV2: React.FC<CompositionProps> = (p) => {
 
   return (
     <AbsoluteFill style={{ background: "#F8F9FA" }}>
+      <Audio src={staticFile("bg-audio.mp4")} volume={1} />
       {/* Scrolling canvas — 10 sections tall */}
       <div style={{ position: "absolute", top: 0, left: 0, width: W, height: H, overflow: "hidden" }}>
         <div style={{
